@@ -89,4 +89,4 @@ module.exports = {
   sortProducts,
   getAvailableProducts,
 };
-console.log("Products loaded");
+console.log("Branch version");
