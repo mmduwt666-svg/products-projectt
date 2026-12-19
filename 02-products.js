@@ -89,3 +89,4 @@ module.exports = {
   sortProducts,
   getAvailableProducts,
 };
+console.log("Products loaded");
